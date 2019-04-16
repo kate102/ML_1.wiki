@@ -1,0 +1,2 @@
+pip install pydotplus
+PyDotPlus is an improved version of the old pydot project that provides a Python Interface to Graphviz’s Dot language.
